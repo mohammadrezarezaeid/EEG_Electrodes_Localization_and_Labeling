@@ -15,6 +15,7 @@ The project introduces a fully automated framework for EEG electrode localizatio
 ├── Detection/
 ├── Registration/
 ├── Manual_Labeling/
+├── Manual_labeling_User_friendly_Example/
 ├── Example/
 ├── Example_Run/
 └── README.md
@@ -54,6 +55,12 @@ This section contains the registration and labeling framework used to align dete
 
 ## 4. Manual_Labeling
 This section contains the manual labeling tools and ground truth preparation methods used for validation and evaluation of the automated framework.
+
+## 5. Manual_labeling_User_friendly_Example: Manual Electrode Labeling
+
+The Manual_labeling_User_friendly_Example/ folder provides an interactive MATLAB tool for labeling the electrodes of the 256-channel EEG cap by hand. Users click the electrodes on a 3D head surface, guided by a 2D map of the cap.
+
+This example is recommended for users who want to label their own subjects, either as ground truth or as a template for registration.
 
 ---
 
